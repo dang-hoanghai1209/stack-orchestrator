@@ -1,0 +1,35 @@
+# Python, environments and builds
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+
+# Local secrets; review tracked content independently of ignore rules
+.env
+.env.*
+!.env.example
+!.env.template
+credentials.json
+.netrc
+*.key
+*.pem
+*.p12
+id_rsa
+id_ed25519
+
+# Local outputs and editor artifacts
+*.log
+*.tmp
+*.swp
+*~
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.vscode/*.local.json
+.idea/workspace.xml
