@@ -25,3 +25,27 @@ Accepted direction concerns planning. Open questions require later evidence and 
 | ADR-019 | Research checkpoint persistence and evidence storage policy | UNDER RESEARCH | Support recovery and provenance | Storage and retention undecided |
 | ADR-020 | Generic adapter interface shape | UNDER RESEARCH | Connect generic skills to project-owned checks | Operations and schemas undecided |
 | ADR-021 | Use skills/verification/ as final physical verification directory | UNDER RESEARCH | Consider a discoverable library location | Only logical consolidation is approved |
+
+## Gate A endorsement record ? separate from ADR closure
+
+Human Gate A accepted the logical foundation with explicit limitations at archive commit `23af875d735b65b62c34b5e575a4bec2fe57c0e8`. The decision source is [GATE_A_HUMAN_ACCEPTANCE](research/phase-01-02/GATE_A_HUMAN_ACCEPTANCE.md), read with [A2_INDEPENDENT_REVIEW](research/phase-01-02/A2_INDEPENDENT_REVIEW.md) and [ARCHITECTURE_DECISION_PROPOSALS](research/phase-01-02/ARCHITECTURE_DECISION_PROPOSALS.md).
+
+These are Gate A endorsed directions. They are not final ADR closure, implementation selection or technical verification.
+
+| ADR | Human Gate A endorsement |
+|---|---|
+| ADR-012 | Native inner-loop coordination and runtime-neutral external verification handoff |
+| ADR-013 | Independent verifier selection, execution, custody and external acceptance |
+| ADR-014 | Native-first discovery and explicit procedure identity |
+| ADR-015 | Playbook judgment separated from repeatable verification lifecycle accounting |
+| ADR-019 | Research recovery checkpoints distinguished from authoritative evidence |
+
+The following ADRs remain deferred with their proposal timing and evidence requirements preserved.
+
+- **ADR-016.** Reconsider a Minimal Vertical Slice in Phases 11?12 if an unanswered integration question requires it. An earlier slice requires a Human roadmap decision.
+- **ADR-017.** Reconsider a Zone 1 Stub with offline integration in Phases 11?12 only if a consumer needs a reproducible simulated response. A stub cannot establish enforcement.
+- **ADR-018.** Reassess final physical package structure in Phases 11?13 after dependency, release and ownership evidence exists.
+- **ADR-020.** Draft the generic adapter boundary in Phase 05, finalize it with Shared Interface Approval in Phase 06, and refine project-local adapters in Phase 10. Real integration remains separately authorized.
+- **ADR-021.** Consider physical verification-directory organization in Phases 08?09 together with ADR-018. No final path is selected at Gate A.
+
+All ten ADR-012?021 retain the authoritative status **UNDER RESEARCH**. Final runtime, verifier version source, registry, workflow engine, slice or stub, package layout, storage policy, generic adapter contract and physical verification directory remain open. Future decisions require the applicable Human authorization, evidence and review. T-01?T-06 remain unresolved carry-forward obligations recorded in [PROJECT_STATUS](PROJECT_STATUS.md) and the Gate A acceptance record.
